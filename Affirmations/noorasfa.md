@@ -1,0 +1,1 @@
+Affirmations Android Project
